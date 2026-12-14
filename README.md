@@ -1,5 +1,7 @@
 # cli-dash
 
+AI-assisted prototype &middot; Use a Python virtual environment for setup.
+
 Beautiful ASCII progress bars and real-time terminal dashboards for Python scripts -- zero dependencies.
 
 ## Features
@@ -14,14 +16,8 @@ Beautiful ASCII progress bars and real-time terminal dashboards for Python scrip
 ## Installation
 
 ```bash
-pip install cli-dash
-```
-
-Or install from source:
-
-```bash
-git clone https://github.com/openclaw/cli-dash.git
-cd cli-dash
+git clone https://github.com/KyleBuildsAI/cli-dash-public.git
+cd cli-dash-public
 pip install .
 ```
 

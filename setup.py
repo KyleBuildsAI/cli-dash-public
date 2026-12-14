@@ -10,7 +10,7 @@ setup(
     long_description_content_type="text/markdown",
     author="OpenClaw",
     license="MIT",
-    url="https://github.com/openclaw/cli-dash",
+    url="https://github.com/KyleBuildsAI/cli-dash-public",
     packages=find_packages(),
     python_requires=">=3.9",
     install_requires=[],
